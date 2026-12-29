@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "provider": "ollama",
+      "model": "llama3.1:8b",
+      "temperature": 0
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen2.5:3b",
+      "temperature": 0
+    }
+  ],
+  "max_tools": 3,
+  "repetitions": 3,
+  "seed": 412
+}

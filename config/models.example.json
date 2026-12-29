@@ -1,0 +1,11 @@
+{
+  "models": [
+    {"provider":"ollama", "model":"llama3.1:8b", "temperature":0},
+    {"provider":"openai", "model":"REPLACE_WITH_VERIFIED_MODEL_ID", "temperature":0},
+    {"provider":"anthropic", "model":"REPLACE_WITH_VERIFIED_MODEL_ID", "temperature":0},
+    {"provider":"gemini", "model":"REPLACE_WITH_VERIFIED_MODEL_ID", "temperature":0}
+  ],
+  "max_tools":3,
+  "repetitions":5,
+  "seed":412
+}
